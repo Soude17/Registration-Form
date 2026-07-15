@@ -1,0 +1,139 @@
+* {
+
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #659287;
+
+}
+
+
+form {
+
+    width: 450px;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 14px;
+
+}
+
+fieldset {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    max-height: 100vh;
+    padding: 15px;
+    border: none;
+    margin: 25px;
+}
+
+
+legend {
+
+    font-size: 33px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+
+    width: 100%;
+    border: 1px solid #B1D3B9;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+
+input[type="submit"] {
+
+    width: 100%;
+    border: 1px solid #ded9ee;
+    padding: 16px;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #88BDA4;
+    color: #fff;
+}
+
+
+.login_text{
+
+    font-size: 14px;
+}
+
+
+.login_link{
+
+    text-decoration: none;
+    color: #659287;
+}
+
+
+.divider {
+
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 15px;
+}
+
+
+.divider::before,
+.divider::after {
+  
+    content: "";
+    flex: 1; 
+    height: 2px;
+    background: #ccc;
+}
+
+
+.divider span {
+  
+    white-space: nowrap;
+    color: #333;
+    font-size: 16px;
+    padding: 0 5px;
+}
+
+
+.google {
+
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    width:100%;
+    border: 1px solid #E6F2DD;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+
+.google_icon {
+
+    width: 18px;
+    height: 18px;
+}
+
+
+.google_link{
+
+    text-decoration: none;
+    color: #333;
+}
